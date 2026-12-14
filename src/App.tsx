@@ -1327,7 +1327,7 @@ export default function App() {
       <div className="about-mark"><img className="brand-logo" src={studioLogo} alt=""/></div>
       <h2>Surgical Studio</h2><p>为手术教学与学术分享而设计的本地视频工作台</p>
       <div className="about-credit"><span>产品创意与设计</span><strong>张洞铭 · Dongming Zhang</strong></div>
-      <small>本地处理视频 · 不上传手术影像 · 2.0 Beta 3 · Mac 试用版</small>
+      <small>本地处理视频 · 不上传手术影像 · Surgical Studio 2.0 · Mac</small>
     </div></div>}
   </div>;
 }

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surgical Studio · 给外科医生的 Mac 手术视频剪辑与演示工具</title>
+<meta name="description" content="两小时的手术录像，会上只讲五分钟。提前标出关键步骤，演示时点一下就能跳转。挑出几段、加上讲解，导出 MP4 或网页与 PPT。中文界面，本机处理。">
+<meta property="og:title" content="Surgical Studio · 讲到哪一步，就播哪一步">
+<meta property="og:description" content="在 Mac 上标出手术步骤，剪出会议短片，制作教学标注。">
+<meta property="og:image" content="https://dongmingzh.github.io/surgical-studio/images/studio.jpg">
+<link rel="icon" href="images/icon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><nav class="wrap" aria-label="主导航"><a href="#home" class="brand"><img src="images/icon.svg" width="40" height="40" alt="">Surgical Studio</a>
+<a href="#tour">怎么用</a><a href="#install">安装帮助</a><a href="https://github.com/dongmingzh/surgical-studio" class="code">GitHub ↗</a>
+<a class="mini" href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg">下载 Mac 版</a></nav></header>
+<main id="home">
+<section class="intro wrap">
+<p class="eyebrow">给外科医生的 Mac 手术视频工作台</p>
+<h1>讲到哪一步，<wbr>就播哪一步<span>。</span></h1>
+<p class="lead">两小时的手术录像，会上只讲五分钟。<br>提前标好步骤，台上点一下就能跳转。<br class="phone">也可以选几段，加上讲解，直接导出。</p>
+<div class="actions"><a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg" class="cta"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Mac 版</a><a href="#assistant">让 AI 帮我安装 ↗</a></div>
+<p class="meta">2.0 · Apple M 系列 · macOS 13+ · 约 137 MB<br>未经 Apple 公证，<a href="#install">首次打开请看这里</a></p>
+</section>
+<section class="wrap" id="tour" aria-label="交互图解">
+<div class="screen"><a href="images/studio.jpg" target="_blank" rel="noopener" title="查看大图"><img width="1920" height="1200" src="images/studio.jpg" alt="手术步骤目录与播放器，已保留三段" fetchpriority="high" id="shot"></a></div>
+<div class="switcher" role="group" aria-label="点击切换软件实拍">
+<button aria-pressed="true" data-name="studio">记位置</button><button aria-pressed="false" data-name="cuts">剪短片</button><button aria-pressed="false" data-name="labels">加标注</button><button aria-pressed="false" data-name="present">上台讲</button></div>
+<p class="tip" aria-live="polite">按 N 记住要讲的位置。点左侧步骤名，马上跳回这一幕。</p>
+<p class="caption">点击上方按钮切换实机截图，点图放大。画面为 AI 合成插图，仅演示软件功能。</p>
+</section>
+<section class="feature wrap">
+<div><p class="eyebrow">剪辑 · 从 20 分钟到 5 分钟</p>
+<h2>只留下要讲的三段。</h2>
+<p>把 MP4 或 MOV 拖进来。看到想留的画面，按一次 <kbd>K</kbd> 开始保留，结束时再按一次。一共选三段，点「预览这 3 段」就能连起来看。</p>
+<p>只想确认有没有剪断关键动作？点「检查衔接」，只看接头前后各最多两秒。</p></div>
+<a href="images/timeline.png" target="_blank" rel="noopener"><img width="920" height="340" loading="lazy" src="images/timeline.png" alt="分别保留 1 分钟、2 分钟和 2 分钟，原速合计 5 分钟"></a>
+</section>
+<section class="teaching wrap">
+<p class="eyebrow">带教 · 把位置指给学生看</p>
+<h2>这里，停三秒。</h2>
+<p>按 <kbd>T</kbd> 写字幕，按 <kbd>L</kbd> 点出引线。镜头移得快，可以设置「定格讲解」，让成片多停几秒。</p>
+<a href="images/annotations.jpg" target="_blank" rel="noopener"><img width="930" height="239" loading="lazy" src="images/annotations.jpg" alt="步骤标题、引线和讲解字幕示例"></a>
+</section>
+<section class="feature reverse wrap">
+<div><p class="eyebrow">分享 · 选对要交的文件</p>
+<h2>一份视频，两种讲法。</h2>
+<p>发给会务组，在「导出与分享」里选「仅保留的 3 段」，导出 MP4。自己上台讲，选择「演示包」，就有可以点步骤跳转的网页和可编辑的 PPT。</p>
+<p>把整个文件夹带到会场。PPT 联动需 Python 3 和包内启动器，建议会前试播，另备 MP4。</p><a href="https://github.com/dongmingzh/surgical-studio/blob/main/docs/guide.md">查看完整操作手册 ↗</a></div>
+<div class="slides"><a href="images/cover.jpg" target="_blank" rel="noopener"><img src="images/cover.jpg" loading="lazy" alt="自动生成的手术汇报封面"></a><a href="images/steps.jpg" target="_blank" rel="noopener"><img src="images/steps.jpg" loading="lazy" alt="可点击的步骤目录"></a></div>
+</section>
+<section id="install"><div class="reading">
+<p class="eyebrow">开始使用 · Surgical Studio 2.0</p><h2>从下载到剪出第一段</h2>
+<ol><li><b>确认你的 Mac 可以用</b><p>点苹果菜单 → 关于本机。芯片为 Apple M 系列，系统为 macOS 13 或更高。暂不支持 Intel Mac、Windows 和手机。</p></li>
+<li><b><a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg">下载 Mac 安装包 ↓</a></b><p>双击下载的 Surgical-Studio-Mac.dmg，把左边的应用拖进右边的「应用程序」。等复制结束，从「应用程序」里打开。无需注册，剪辑和导出 MP4 所需的工具已内置。</p></li>
+<li><b>用样片练习一次</b><p>在首页点「第一次使用？用样片练习剪辑」，跟着提示点「开始保留」「结束保留」「预览这 1 段」。练习不会改动你的项目。</p></li></ol>
+<details><summary>Mac 提示无法验证开发者，怎么办？</summary><p>此版本仅在本地签名，未经 Apple 公证。请先核对来源和<a href="https://github.com/dongmingzh/surgical-studio/blob/main/docs/install.md">文件校验值</a>，再阅读 <a href="https://support.apple.com/zh-cn/102445">Apple 安全说明</a>。确认来源可信、文件未被篡改且单位允许后，可在「系统设置 → 隐私与安全性」中自行决定是否仍要打开。提示文件损坏或恶意软件时请停止安装。</p></details>
+<details><summary>视频会上传吗？下次还能接着剪吗？</summary><p>视频只在本机处理。按 ⌘ S 保存，保留原片，下次点「打开项目」选 JSON。软件不会自动脱敏，请仅使用已获授权的素材，分享前检查画面、声音、封面与署名。不要把病例或项目文件发给 AI 或上传 GitHub。</p></details>
+<div id="assistant"><h3>想让 AI 帮你安装？</h3><p>复制这段话发给 WorkBuddy 或 ChatGPT。有 Mac 操作权限的助手可以协助安装，其他助手可以一步一步教你。无需发送任何病例。</p>
+<textarea aria-label="发送给 AI 的安装说明" readonly rows="5">请按这份说明帮我安装 Surgical Studio。先检查我的 Mac 是否兼容，下载后核对文件。遇到系统授权请停下来让我确认，不要读取我的视频。如果你不能操作电脑，请一步一步带我安装。
+https://raw.githubusercontent.com/dongmingzh/surgical-studio/main/docs/install.md</textarea>
+<button class="mini" id="copy" hidden>复制给 AI</button> <span role="status" id="status"></span></div>
+</div></section></main>
+<footer class="wrap"><b>Surgical Studio</b><span>张洞铭 · Dongming Zhang</span><a href="https://github.com/dongmingzh/surgical-studio#readme">GitHub ↗</a><a href="https://github.com/dongmingzh/surgical-studio/issues">反馈问题</a></footer>
+<script>
+const tips={
+studio:'按 N 记住要讲的位置。点左侧步骤名，马上跳回这一幕。',
+cuts:'在「成片」里调整顺序和倍速。输入会议目标时长，还能得到倍速建议。',
+labels:'暂停，按 L，点中要标的位置。拖动文字换位置，双击改字。',
+present:'点「演示」，再点步骤名。暂停时跳转，画面也会保持暂停。'
+}
+const shot=document.querySelector('#shot')
+document.querySelectorAll('.switcher button').forEach(btn=>btn.onclick=()=>{
+  const name=btn.dataset.name
+  document.querySelectorAll('.switcher button').forEach(other=>other.setAttribute('aria-pressed',String(btn===other)))
+  shot.parentNode.href=shot.src='images/'+name+'.jpg'
+  shot.alt=btn.textContent+'界面'
+  document.querySelector('.tip').textContent=tips[name]
+})
+const copy=document.querySelector('#copy'), msg=document.querySelector('#status'), field=document.querySelector('textarea')
+copy.hidden=false
+copy.onclick=async()=>{
+  try{await navigator.clipboard.writeText(field.value);msg.textContent='已复制，粘贴给助手即可。'}
+  catch{field.focus();field.select();msg.textContent='已选中，请手动复制。'}
+}
+</script>
+</body>
+</html>

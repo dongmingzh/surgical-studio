@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="350" viewBox="0 0 580 350">
+<rect width="580" height="350" fill="#efeff3"/>
+<text x="290" y="55" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" font-weight="500" fill="#242532">把左侧的应用拖到右侧文件夹</text>
+<path d="M252 172h72m-15-15 15 15-15 15" stroke="#777984" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="290" y="307" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="13" fill="#58596a">复制完成后，从「应用程序」打开 Surgical Studio</text>
+</svg>

@@ -9,7 +9,7 @@ const { probe, run, exportVideo } = require('./media.cjs');
 const {outputTime} = require('./holds.mjs');
 const { makeBundle } = require('./presentation.cjs');
 
-// Keep the beta recovery file and proxies separate from the earlier local installation.
+// Keep the v2 recovery file and proxies separate from the earlier local installation.
 const dataDir = process.env.SURGICAL_STUDIO_DATA_DIR ? path.resolve(process.env.SURGICAL_STUDIO_DATA_DIR)
   : path.join(app.getPath('appData'), 'Surgical Studio 2');
 fs.mkdirSync(dataDir,{recursive:true});

@@ -2,7 +2,7 @@ const {build,Platform,Arch}=require('electron-builder');
 const {execFileSync}=require('node:child_process');
 const fs=require('node:fs');
 const path=require('node:path');
-const output='release/download';
+const output='release/2.0';
 const app=path.join(output,'mac-arm64/Surgical Studio.app');
 const media=['ffmpeg','ffprobe','FFmpeg-COPYING.txt','x264-COPYING.txt'];
 if(process.platform!=='darwin'||process.arch!=='arm64')throw Error('Use an Apple Silicon Mac');
@@ -29,6 +29,12 @@ async function pack(){
   for(const file of ['ffmpeg','ffprobe'])run('codesign','--force','--sign','-',path.join(app,'Contents/Resources/media',file));
   run('codesign','--force','--deep','--sign','-',app);
   run('codesign','--verify','--strict','--deep',app);
-  run('ditto','-c','-k','--norsrc','--keepParent',app,path.join(output,'Surgical-Studio-Mac-arm64.zip'));
+  await build({targets:Platform.MAC.createTarget(['dmg'],Arch.arm64),prepackaged:path.resolve(app),config:{
+    ...require('../package.json').build,directories:{output},dmg:{
+      title:'Surgical Studio',artifactName:'Surgical-Studio-Mac.dmg',writeUpdateInfo:false,
+      background:'assets/installer.png',iconSize:104,window:{width:580,height:350},
+      contents:[{x:145,y:176,type:'file'},{x:435,y:176,type:'link',path:'/Applications'}]
+    }
+  }});
 }
 pack().catch(err=>{console.error(err);process.exitCode=1});
