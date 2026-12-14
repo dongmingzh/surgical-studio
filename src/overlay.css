@@ -1,0 +1,43 @@
+.annotation-layer { overflow:hidden; position: absolute; inset: 0; pointer-events: none; }
+.annotation-overlay { pointer-events: auto; box-sizing: border-box; width: max-content; max-width: 72%; color: #f5f5f2; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; font-weight: 480; line-height: 1.3; letter-spacing: .005em; border-radius: 0; text-shadow: 0 1px 3px #0c151bbb, 0 3px 9px #0c151b72; }
+.annotation-overlay.annotation-font-editorial { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif; font-weight: 400; letter-spacing: .025em; }
+.annotation-overlay span { display: block; white-space: pre-wrap; }
+.annotation-overlay.annotation-clean { background: none; padding: .2em .25em; font-weight: 480; }
+.annotation-overlay:is(.annotation-lowerThird,.annotation-title){max-width:none;color:#fffdf9}
+.annotation-overlay:is(.annotation-lowerThird,.annotation-title) span{white-space:pre;overflow-wrap:normal}
+.annotation-overlay.annotation-lowerThird{padding:.26em 0;line-height:1.36;text-align:center;font-weight:450;text-shadow:0 .03em .09em #40020b66}
+.annotation-overlay.annotation-title{padding:.78em .5em .22em;line-height:1.26;text-align:left;font-weight:600;text-shadow:0 .035em .12em #10070b96;isolation:isolate}
+.annotation-overlay.annotation-title::after{content:'';position:absolute;inset:-110% -36%;background:radial-gradient(ellipse 58% 58% at 37% 55%,#110f14c4,#110f1482 42%,#110f1400);z-index:-1;pointer-events:none}
+.annotation-overlay.annotation-title::before{content:'';position:absolute;top:.2em;left:.5em;width:1.12em;height:.09em;border-radius:.04em;background:#ff4c5b}
+.annotation-overlay.annotation-title small{display:block;margin-top:.32em;color:#f3efed;font:.57em/1.4 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.04em;white-space:pre}
+.annotation-lowerThird .annotation-inline-input{background:none;text-align:center;box-shadow:none;field-sizing:content;min-height:1.36em;max-height:5.6em;overflow:auto}
+.annotation-lowerThird .annotation-inline-input::placeholder{color:#ffffffce}
+.annotation-overlay.annotation-anatomy { background: none; padding: .16em .25em; text-align: left; font-weight: 510; text-shadow: 0 1px 3px #081218,0 2px 7px #081218a6; }
+.annotation-overlay.annotation-font-editorial { font-weight: 400; }
+.annotation-overlay.active { outline: none; }
+.annotation-inline-input { display: block; width: 100%; min-width: 8em; max-width: 100%; border: 0; outline: none; background: #151a1dbb; color: #fff; font: inherit; line-height: inherit; letter-spacing: inherit; resize: none; padding: 0; box-shadow: 0 2px 0 #e26370; }
+.annotation-inline-input.subtitle { margin-top: .32em; font-size: .58em; color: #ede6e1; }
+.annotation-leader,.annotation-vector { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.annotation-leader line { stroke: #f2f3ee; stroke-opacity: .95; stroke-width: 1.6px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
+.annotation-leader circle { fill: #f2f3ee; stroke: #29383a; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.annotation-leader circle.movable,.annotation-vector .vector-handle { pointer-events: all; cursor: crosshair; }
+.annotation-vector path { filter: drop-shadow(0 1px 2px #081218b8); }
+.annotation-vector path.editable { pointer-events: stroke; cursor: copy; }
+.annotation-vector .vector-handle { fill: #f5f5f2; stroke: #1c2930; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.annotation-draw-surface { position: absolute; z-index: 8; cursor: crosshair; }
+.annotation-draw-surface span { position: absolute; top: 15px; left: 50%; transform: translateX(-50%); border: 1px solid #ffffff35; border-radius: 20px; background: #111b20de; color: #ecf1ee; padding: 7px 13px; white-space: nowrap; font-size: 11px; pointer-events: none; }
+.annotation-color-choice { display: flex; flex-direction: column; gap: 8px; color: #aab4be; font-size: 11px; }
+.annotation-color-choice>div { display: flex; gap: 9px; }
+.annotation-color-choice button { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #1e252a; background: var(--annotation-color); box-shadow: 0 0 0 1px #ffffff30; }
+.annotation-color-choice button.active { box-shadow: 0 0 0 2px #d9e2df,0 0 0 4px #1e252a; }
+.about-backdrop { position: absolute; inset: 0; z-index: 100; display: grid; place-items: center; background: #0b0e13ad; -webkit-app-region: no-drag; }
+.about-dialog { position: relative; width: 380px; padding: 34px; border: 1px solid #ffffff20; border-radius: 16px; background: #24272d; box-shadow: 0 28px 75px #0009; text-align: center; }
+.about-close { position: absolute; right: 15px; top: 15px; display: grid; place-items: center; width: 28px; height: 28px; border: 0; border-radius: 7px; color: #aab2bd; background: transparent; }
+.about-close:hover { background: #ffffff12; color: #fff; }
+.about-mark { display: grid; place-items: center; width: 43px; height: 43px; margin: 0 auto 17px; border-radius: 12px; background: #d1545e26; }
+.about-mark .brand-mark span { background: #d76772; }
+.about-dialog h2 { margin: 0 0 8px; font-size: 20px; letter-spacing: -.03em; }
+.about-dialog p { margin: 0; color: #a6afb9; font-size: 12px; line-height: 1.6; }
+.about-credit { display: flex; flex-direction: column; gap: 8px; margin: 26px 0 24px; padding: 20px 0; border-top: 1px solid #ffffff12; border-bottom: 1px solid #ffffff12; }
+.about-credit span, .about-dialog small { color: #89929d; font-size: 11px; }
+.about-credit strong { color: #e8ebef; font-size: 15px; font-weight: 620; }

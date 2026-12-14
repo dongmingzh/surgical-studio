@@ -1,0 +1,55 @@
+{
+  "name": "surgical-studio",
+  "version": "2.0.0-beta.3",
+  "description": "Offline surgical video presentation workbench",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k \"vite --host 127.0.0.1\" \"wait-on http://127.0.0.1:5173 && electron .\"",
+    "build": "tsc --noEmit && vite build",
+    "start": "electron .",
+    "test": "node --test tests/*.test.cjs",
+    "test:guide": "node scripts/guide-smoke.cjs",
+    "pack:release": "npm run build && node scripts/package-public.cjs",
+    "test:v2": "node scripts/v2-smoke.cjs",
+    "test:ui": "node scripts/ui-smoke.cjs",
+    "icon:mac": "node scripts/make-icon.cjs",
+    "pack:mac": "npm run build && electron-builder --mac dir --arm64"
+  },
+  "keywords": [],
+  "author": "Surgical Studio",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "lucide-react": "^1.70.0",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "concurrently": "^10.0.6",
+    "electron": "^45.2.3",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6",
+    "wait-on": "^9.5.1"
+  },
+  "overrides": {
+    "image-size": "^2.0.3"
+  },
+  "build": {
+    "appId": "studio.surgical.app",
+    "productName": "Surgical Studio",
+    "directories": { "output": "release/v2" },
+    "files": [ "dist/**/*", "electron/**/*", "package.json" ],
+    "asar": true,
+    "asarUnpack": [ "node_modules/sharp/**/*", "node_modules/@img/**/*" ],
+    "mac": { "target": "dir", "icon": "assets/icon.icns", "category": "public.app-category.medical", "identity": null }
+  }
+}
