@@ -2,7 +2,7 @@ const {build,Platform,Arch}=require('electron-builder');
 const {execFileSync}=require('node:child_process');
 const fs=require('node:fs');
 const path=require('node:path');
-const output='release/2.0';
+const output=path.join('release',require('../package.json').version);
 const app=path.join(output,'mac-arm64/Surgical Studio.app');
 const media=['ffmpeg','ffprobe','FFmpeg-COPYING.txt','x264-COPYING.txt'];
 if(process.platform!=='darwin'||process.arch!=='arm64')throw Error('Use an Apple Silicon Mac');

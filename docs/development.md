@@ -43,4 +43,4 @@ npm run pack:release
 
 构建脚本下载并核对固定版本的 FFmpeg、x264 和 pkgconf 源码，在临时目录中编译，不向系统目录写入工具。应用按环境变量 SURGICAL_STUDIO_FFMPEG_DIR、应用内置的 media 文件夹、Homebrew 与 PATH 的顺序查找程序。
 
-应用与 Surgical-Studio-Mac.dmg 位于 release/2.0，仅作本地临时签名，未做 Apple 公证。分发时同时提供 [第三方说明](../THIRD-PARTY.md) 中的对应源码和许可文件。不要将项目恢复文件、原始视频、演示包或 test-artifacts 目录提交到公开仓库。
+应用与 Surgical-Studio-Mac.dmg 位于 release/<版本号>，仅作本地临时签名，未做 Apple 公证。分发时同时提供 [第三方说明](../THIRD-PARTY.md) 中的对应源码和许可文件。不要将项目恢复文件、原始视频、演示包或 test-artifacts 目录提交到公开仓库。

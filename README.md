@@ -5,7 +5,7 @@
 
 <p><picture>
   <source media="(max-width: 1140px)" srcset="assets/readme/rule.svg">
-  <img align="right" width="414" src="assets/readme/deck.png" alt="软件导出的可编辑 PPT 封面和目录">
+  <img align="right" width="414" src="assets/readme/export-web.jpg" alt="导出演示包中的网页实拍。左边播放视频，右边点击步骤跳转。">
 </picture></p>
 
 **上台还在拖进度条找画面？**<br>标好步骤，现场[点名称就能跳转](#jump)。
@@ -18,7 +18,7 @@
 
 <p align="center">
   <br clear="right">
-  <a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg"><img src="docs/images/download.png" width="190" alt="下载 Surgical Studio 2.0 Mac 版"></a><br>
+  <a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg"><img src="docs/images/download.png" width="190" alt="下载 Surgical Studio 2.0.1 Mac 版"></a><br>
   Apple 芯片 · macOS 13+<br>
   未经 Apple 公证，请先看<a href="docs/install.md">安装说明</a>
 </p>
@@ -28,7 +28,7 @@
 <summary><strong>安装与入门 · 先用样片练习</strong></summary>
 
 1. 打开苹果菜单 →「关于本机」，确认搭载 Apple 芯片且系统为 macOS 13 或以上。MacBook Neo 的 A18 Pro 符合安装条件。暂不提供 Intel Mac、Windows 或手机版安装包。
-2. [下载 Mac 版](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg)，只需约 137 MB 的 `Surgical-Studio-Mac.dmg`。双击打开，把左边的应用拖到右边的「应用程序」。复制完成后，从「应用程序」打开。遇到安全提示，请先看[安装与校验说明](docs/install.md)。
+2. [下载 Mac 版](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg)，只需约 137 MB 的 `Surgical-Studio-Mac.dmg`。双击打开，把左边的应用拖到右边的「应用程序」。复制完成后，从「应用程序」打开。遇到安全提示，请先看[安装与校验说明](docs/install.md)。
 3. 点「第一次使用？用样片练习剪辑」。点「开始保留」，等几秒，点「结束保留」，再点「预览这 1 段」。练习不会改动你的项目。
 
 也可以[复制安装说明给 WorkBuddy 或 ChatGPT](https://dongmingzh.github.io/surgical-studio/#assistant)。只发安装说明，请勿发送病例或项目。
@@ -135,12 +135,16 @@ Surgical Studio 是一款中文 Mac 应用，无需注册。把 MP4 或 MOV 拖�
 
 > 只交刚才选好的三段，请选 **仅保留的 3 段**。选择「完整视频」会把没勾选的画面也导出。交付前播放实际文件，检查开头、接头和结尾。
 
-**想在 PPT 里点步骤，选演示包。** 软件会生成视频、带目录的网页和可编辑的幻灯片。剪辑后，步骤时间自动重算。上面三段按原速拼接，第二段从短片的 01:00 开始，第三段从 03:00 开始。
+**想在会上按步骤播放，选演示包。** 网页把视频和步骤目录放在同一屏。可编辑的 PPT 分成封面和目录，放映时点击步骤名称可打开网页并跳到对应画面。剪辑后，步骤时间自动重算。上面三段按原速拼接，第二段从短片的 01:00 开始，第三段从 03:00 开始。
+
+[查看导出网页实拍](assets/readme/export-web.jpg)
 
 <details>
-<summary><strong>看 PPT 效果和会场播放方法</strong></summary>
+<summary><strong>看新版 PPT 封面、章节页和会场播放方法</strong></summary>
 
-<img src="docs/images/cover.jpg" width="49%" alt="模拟训练演示文稿封面"> <img src="docs/images/steps.jpg" width="49%" alt="三段成片在 PPT 中的新起点">
+![新版可编辑 PPT 封面。模拟训练画面与播放入口。](docs/images/cover.jpg)
+
+![新版 PPT 章节页。点击步骤名称可以在演示网页跳转。](docs/images/steps.jpg)
 
 可以选暂停画面做封面，填写会议、术者、医院和科室。把**整个演示文件夹**复制到会场电脑。PPT 联动需要 Python 3，先运行「启动演示.command」（Mac）或「Start Presentation.bat」（Windows），保持启动窗口打开，再在 PPT 放映时点步骤。
 

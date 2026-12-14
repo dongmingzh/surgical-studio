@@ -4,107 +4,160 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,"><title>手术视频演示</title>
 <style>
-:root{font:15px -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color-scheme:dark;background:#111113;color:#f7f6f2;--dim:#adadb5;--accent:#ef4555;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
-*{box-sizing:border-box}body,h1,h2,p{margin:0}
-button,select,input{cursor:pointer;font:inherit;color:inherit}
-button,select{background:none;border:0;border-radius:9px;padding:9px 11px;font-size:14px}
-option{background:#202023}button:disabled{opacity:.38;cursor:default}
-button:hover:not(:disabled),select:hover{background:#ffffff10}
-:focus-visible{outline:2px solid #acc9ff}
-.shell{height:100dvh;min-height:500px;display:grid;grid-template-columns:clamp(242px,21vw,354px) minmax(0,1fr)}
-aside{display:flex;flex-direction:column;min-height:0;padding:74px 10px 22px 16px}
-.identity{margin:0 14px 25px;line-height:1.6;overflow-wrap:anywhere;max-height:32%;overflow:auto}
-.identity:before{content:"";display:block;width:30px;height:3px;border-radius:2px;background:var(--accent);margin:3px 0 16px}
-.identity h2{font-weight:500;font-size:clamp(16px,1.29vw,24px)}
-#credit:not(:empty){color:var(--dim);margin-top:7px;font-size:13px}
-nav{overflow:auto;scrollbar-width:thin;scrollbar-color:#454549 transparent}
-.chapter{position:relative;width:100%;display:flex;align-items:baseline;padding:14px;text-align:left;gap:14px;line-height:1.5;color:#c1c1c7;margin-bottom:3px}
-.chapter.active{background:#ffffff0e;color:white}
-.chapter.active:before{content:'';position:absolute;left:0;top:calc(50% - 10px);height:20px;width:3px;background:var(--accent);border-radius:4px}
-.index,.time{font-size:12px;color:var(--dim)}.index{min-width:16px}
-.active .index{color:#ff7783}.name{font-size:clamp(15px,1.15vw,22px);font-weight:450;overflow-wrap:anywhere}
-.time{display:block;margin-top:4px}.active .name{font-weight:550}.active .time{color:#d0d0d5}
-main{display:flex;flex-direction:column;min-height:0;padding:0 24px 20px 16px;container-type:inline-size}
-header.heading{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
-h1{font:600 clamp(23px,2vw,34px)/1.38 "Songti SC",STSong,SimSun,serif;letter-spacing:.035em;overflow-wrap:anywhere;max-height:3em;overflow:auto}
-.stage{position:relative;flex:1;min-height:0;max-height:calc(100cqw / var(--ratio,1.77778));margin:auto 0}
-video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:12px;cursor:pointer}
-footer,.tools,.transport{display:flex;align-items:center;gap:6px;color:#d3d3da;white-space:nowrap}
-footer{display:grid;grid-template-columns:1fr auto 1fr;min-height:40px}
-.transport{gap:12px}.tools{justify-self:end}
-#status{font-size:14px;color:#ffc3ca;overflow-wrap:anywhere}
-#loop.on{color:#ff8b93}#full{white-space:nowrap;color:#d3d3da}
-#play{display:grid;place-items:center;background:#ffffff14;border-radius:50%;width:40px;height:40px;color:white}
-#play:hover{background:#ffffff24}
-#play svg{width:19px;height:19px;fill:currentColor}
-#stamp{font-size:14px;font-weight:500}#stamp span{font-size:13px;font-weight:400;color:var(--dim)}
-#scrub{width:100%;margin:10px 0 4px;appearance:none;background:none;height:22px;--played:0%}
-#scrub::-webkit-slider-runnable-track{height:4px;background:linear-gradient(90deg,#f6f5ef var(--played),#474749 var(--played));border-radius:4px}
-#scrub::-webkit-slider-thumb{appearance:none;background:#fff;width:4px;height:16px;border-radius:3px;margin-top:-6px}
-#scrub::-moz-range-track{background:#474749;height:4px}
-#scrub::-moz-range-progress{background:#f6f5ef;height:4px}
-#scrub::-moz-range-thumb{background:white;width:4px;height:16px;border:none}
-#volume{width:65px;accent-color:white;margin:0}
-#sound{display:grid;place-items:center;padding-inline:5px}
-#sound svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7}
-#back,#forward{padding-inline:6px;font-size:13px}
-@container(max-width:830px){#volume{display:none}.tools{gap:1px}.tools button,.tools select{padding-inline:5px}.transport{gap:4px}}
-@media(max-width:850px){
-.shell{display:flex;flex-direction:column-reverse;height:auto;min-height:0}
-main{padding:0 16px 10px}header.heading{min-height:68px;gap:10px}
-.stage{aspect-ratio:var(--ratio,1.77778);flex:none;max-height:65dvh;width:100%}
-aside{padding:16px 8px}.identity{margin-bottom:13px}h1{font-size:21px}
+:root {
+  color-scheme: light;
+  background: #f7f6f2;
+  color: #242421;
+  --muted: #5b5853;
+  --rule: #dedbd4;
+  --accent: #9c2436;
+  --tint: #ede8e0;
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
 }
-@container(max-width:560px){
-footer{grid-template-columns:auto 1fr;row-gap:8px}#stamp{grid-column:1/-1}
-#stamp,#stamp span{font-size:12px}.transport{gap:3px}
-#play{width:34px;height:34px}.tools button,.tools select{font-size:13px}
+* { box-sizing: border-box }
+body, h1, h2, p { margin: 0 }
+button, select, input { cursor: pointer; font: inherit; color: inherit }
+button, select { background: transparent; border: 0; border-radius: 7px; min-height: 40px; padding: 7px 10px }
+button:hover:not(:disabled), select:hover { background: var(--tint) }
+button:disabled { opacity: .48; cursor: default }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+[hidden] { display: none !important }
+.shell { width: min(100% - 80px, 1400px); margin: 0 auto; padding: clamp(30px, 5dvh, 72px) 0 28px }
+.heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; padding-bottom: 22px; border-bottom: 1px solid var(--rule) }
+.identity { min-width: 0; overflow-wrap: anywhere }
+#meeting, #credit { color: var(--muted); font-size: 14px }
+#meeting:not(:empty) { margin-bottom: 6px }
+h1 { font: 600 clamp(27px, 3.35vw, 52px)/1.2 "Songti SC", STSong, "Noto Serif CJK SC", SimSun, serif; letter-spacing: -.025em }
+#credit:not(:empty) { margin-top: 8px }
+#full { flex-shrink: 0; border: 1px solid var(--rule); white-space: nowrap; padding-inline: 14px }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) clamp(204px, 22vw, 310px); gap: clamp(20px, 3.25vw, 52px); padding-top: 25px }
+.layout.no-chapters { grid-template-columns: minmax(0, 1fr) }
+main { min-width: 0; container-type: inline-size }
+.stage { width: 100%; aspect-ratio: var(--ratio, 1.77778); max-height: min(65svh, 800px); position: relative; overflow: hidden; background: #151619; border-radius: 10px }
+video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; cursor: pointer }
+#status:not(:empty) { margin-top: 10px; color: var(--accent); overflow-wrap: anywhere }
+aside { display: flex; flex-direction: column; min-width: 0; max-height: calc(min(65svh, 800px) + 75px) }
+.directory { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 0 0 12px }
+.directory h2 { font-size: 16px; font-weight: 650 }
+#count { color: var(--muted); font-size: 13px }
+nav { overflow: auto; border-top: 1px solid var(--rule); scrollbar-width: thin; padding-inline: 3px; margin-inline: -3px }
+.chapter { width: 100%; display: grid; grid-template-columns: 25px minmax(0, 1fr) auto; gap: 8px; align-items: baseline; text-align: left; border-radius: 0; border-bottom: 1px solid var(--rule); padding: 14px 10px; min-height: 56px; line-height: 1.45 }
+.chapter:focus-visible { outline-offset: -2px }
+.chapter.active { background: var(--tint); box-shadow: inset 2px 0 var(--accent) }
+.index, .time { color: var(--muted); font-size: 13px }
+.name { font-size: 17px; overflow-wrap: anywhere }
+.active .index { font-weight: 700; color: var(--accent) }
+.active .name { font-weight: 650 }
+.controls { display: grid; grid-template-columns: 1fr auto; gap: 6px; align-items: center; padding-top: 7px }
+.transport, .tools { display: flex; gap: 4px; align-items: center }
+.transport #back, .transport #forward { color: var(--muted); padding-inline: 6px; white-space: nowrap; font-size: 13px }
+#stamp { color: var(--muted); font-size: 13px; white-space: nowrap; margin-left: 6px }
+#now { color: #242421; font-weight: 650 }
+#play { display: grid; place-items: center; width: 40px; padding: 0; color: #fff; background: #292a27; border-radius: 50% }
+#play:hover { background: #454441 }
+#play svg { width: 17px; height: 17px; fill: currentColor }
+#loop { white-space: nowrap; font-size: 13px }
+#loop.on { color: var(--accent); background: var(--tint) }
+#scrub { display: block; width: 100%; margin: 8px 0 0; appearance: none; background: none; height: 20px; --played: 0% }
+#scrub::-webkit-slider-runnable-track { height: 3px; background: linear-gradient(90deg, #353532 var(--played), #d7d4cb var(--played)); border-radius: 5px }
+#scrub::-webkit-slider-thumb { appearance: none; background: #353532; width: 11px; height: 11px; border-radius: 50%; margin-top: -4px }
+#scrub::-moz-range-track { background: #d7d4cb; height: 3px }
+#scrub::-moz-range-progress { background: #353532; height: 3px }
+#scrub::-moz-range-thumb { background: #353532; width: 11px; height: 11px; border: none; border-radius: 50% }
+#volume { width: 59px; accent-color: #353532; margin: 0 }
+#sound { display: grid; place-items: center }
+#sound svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 1.7 }
+@container (max-width: 650px) {
+  #volume { display: none }
 }
-@container(max-width:350px){#back,#forward{display:none}h1{font-size:18px}}
+@container (max-width: 460px) {
+  .controls { grid-template-columns: 1fr }
+  .transport, .tools { flex-wrap: wrap }
+  .transport { gap: 7px }
+  .tools { justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 4px }
+}
+@media (max-width: 820px) {
+  .shell { width: calc(100% - 32px); padding-top: 24px }
+  .heading { align-items: center; gap: 9px; padding-bottom: 16px }
+  .layout { grid-template-columns: 1fr; padding-top: 16px; gap: 24px }
+  aside { max-height: none }
+  .name { font-size: 16px }
+  #full { font-size: 13px; padding-inline: 9px }
+  h1 { font-size: clamp(23px, 5.5vw, 34px) }
+}
 </style>
 </head>
 <body>
-<div class="shell"><aside><header class="identity"><h2 id="meeting"></h2><p id="credit"></p></header><nav aria-label="关键步骤" id="chapters"></nav></aside>
-<main><header class="heading"><h1 id="title"></h1><button id="full">全屏演示</button></header>
+<div class="shell">
+<header class="heading">
+  <div class="identity"><p id="meeting"></p><h1 id="title"></h1><p id="credit"></p></div>
+  <button id="full" type="button">全屏演示</button>
+</header>
+<div class="layout">
+<main>
 <div class="stage"><video id="video" src="video.mp4" poster="封面.jpg" controls playsinline preload="metadata"></video></div>
 <div id="status" role="status"></div>
 <input type="range" id="scrub" aria-label="播放进度" value="0" min="0" step=".01" max="1">
-<footer>
+<div class="controls" aria-label="播放控制">
+<div class="transport">
+<button id="play" aria-label="播放"><svg aria-hidden="true" viewBox="0 0 24 24"><path id="glyph" d="M5 3 L21 12 L5 21Z"/></svg></button>
+<button id="back" aria-label="后退 10 秒">−10 s</button>
+<button id="forward" aria-label="前进 10 秒">+10 s</button>
 <div id="stamp"><b id="now">00:00:00</b> <span id="total"></span></div>
-<div class="transport"><button id="back" aria-label="后退 10 秒">−10 s</button>
-<button id="play" aria-label="播放"><svg viewBox="0 0 24 24"><path id="glyph" d="M5 3 L21 12 L5 21Z"/></svg></button>
-<button id="forward" aria-label="前进 10 秒">+10 s</button></div>
-<div class="tools"><button id="loop" disabled>循环当前步骤</button>
+</div>
+<div class="tools"><button id="loop" aria-pressed="false" disabled>循环本步</button>
 <select aria-label="播放速度" id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
 <button id="sound" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path id="waves" d="M16 8Q20 12 16 16 M19 5Q26 12 19 19"/></svg></button>
 <input id="volume" type="range" aria-label="音量" min="0" max="1" step=".01" value="1">
-</div></footer></main></div>
+</div></div>
+</main>
+<aside id="directory" aria-labelledby="chapter-title">
+  <header class="directory"><h2 id="chapter-title">关键步骤</h2><span id="count"></span></header>
+  <nav aria-label="关键步骤" id="chapters"></nav>
+</aside>
+</div></div>
 <script>
 const data=/*PROJECT*/;
 const el=id=>document.getElementById(id),v=el('video'),nav=el('chapters'),repeat=el('loop');
 document.title=el('title').textContent=data.title;
-el('meeting').textContent=data.meeting||'关键步骤';
-el('credit').textContent=data.credit;
+el('meeting').textContent=data.meeting||'';
+el('credit').textContent=data.credit||'';
+el('count').textContent=data.chapters.length+' 步';
+el('directory').hidden=!data.chapters.length;
+document.querySelector('.layout').classList.toggle('no-chapters', !data.chapters.length);
 const clock=t=>[Math.floor(t/3600),Math.floor(t%3600/60),Math.floor(t%60)].map(x=>String(x).padStart(2,'0')).join(':');
 let current=null, loop=false;
 function select(c){
   if(current===c)return;
   current=c;
   const i=data.chapters.indexOf(c);
-  nav.querySelector('.active')?.classList.remove('active');
+  const previous=nav.querySelector('.active');
+  previous?.classList.remove('active');
+  previous?.removeAttribute('aria-current');
   const item=nav.children[i];
-  if(item){item.classList.add('active');if(innerWidth>850)item.scrollIntoView({block:'nearest'})}
+  if(item){
+    item.classList.add('active');
+    item.setAttribute('aria-current','true');
+    if(innerWidth>820 && nav.scrollHeight>nav.clientHeight){
+      const row=item.getBoundingClientRect(), list=nav.getBoundingClientRect();
+      if(row.top<list.top)nav.scrollTop+=row.top-list.top;
+      else if(row.bottom>list.bottom)nav.scrollTop+=row.bottom-list.bottom;
+    }
+  }
   if(!v.error)el('status').textContent='';
   repeat.disabled=c?.end==null;
 }
 function setLoop(on){
   loop=on;repeat.classList.toggle('on',on);
-  repeat.textContent=on?'停止循环':'循环当前步骤';
+  repeat.setAttribute('aria-pressed',String(on));
+  repeat.textContent=on?'停止循环':'循环本步';
 }
 function jump(c){setLoop(false);select(c);v.currentTime=c.start}
 data.chapters.forEach((c,i)=>{
-  const b=document.createElement('button');b.className='chapter';
-  b.innerHTML='<span class="index"></span><span><span class="name"></span><span class="time"></span></span>';
+  const b=document.createElement('button');b.className='chapter';b.type='button';
+  b.innerHTML='<span class="index" aria-hidden="true"></span><span class="name"></span><span class="time"></span>';
   b.querySelector('.index').textContent=String(i+1).padStart(2,'0');
   b.querySelector('.name').textContent=c.name;
   b.querySelector('.time').textContent=clock(c.start);
@@ -120,7 +173,7 @@ function update(){
 function init(){
  el('total').textContent='/ '+clock(v.duration);
  scrub.max=v.duration;
- v.parentElement.style.setProperty('--ratio',v.videoWidth/v.videoHeight);
+ if(v.videoWidth&&v.videoHeight)v.parentElement.style.setProperty('--ratio',v.videoWidth/v.videoHeight);
  update();
  const id=new URLSearchParams(location.search).get('chapter');
  const c=data.chapters.find(c=>c.id===id);

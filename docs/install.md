@@ -1,6 +1,6 @@
-# 安装 Surgical Studio 2.0
+# 安装 Surgical Studio 2.0.1
 
-[**下载 Mac 安装包（约 137 MB）**](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg)　·　[图文使用说明](https://github.com/dongmingzh/surgical-studio#readme)
+[**下载 Mac 安装包（约 137 MB）**](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg)　·　[图文使用说明](https://github.com/dongmingzh/surgical-studio#readme)
 
 ## 我自己安装
 
@@ -33,9 +33,9 @@ https://raw.githubusercontent.com/dongmingzh/surgical-studio/main/docs/install.m
 1. 先说明你能否控制用户的 Mac。没有本机权限时，只讲上面的安装步骤，每次一步。如果助手运行在云端，不要把云端机器当成用户的 Mac。
 2. 仅核对 macOS 版本和芯片型号。只支持 Apple Silicon，macOS ≥ 13。优先查看「关于本机」，注意 Rosetta 下的进程架构可能与机器不同。不兼容即停止。
 3. 仅从下列项目的 GitHub Release 下载，允许 GitHub 自身的附件跳转。不要从镜像下载，不要让用户下载源代码或安装开发工具。若已有同名文件，不要静默覆盖。
-   - 版本为 2.0.0，仓库为 `dongmingzh/surgical-studio`。
-   - [Surgical-Studio-Mac.dmg](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg)
-   - SHA-256 为 `6c8d063521a37ab768cc66c1d7957c50013ae06d1d17cd0b7a44e96643073177`
-   - 在 Mac 对实际下载文件运行 `shasum -a 256 "$HOME/Downloads/Surgical-Studio-Mac.dmg"`（路径按实际位置调整），并与上述值及[发布校验清单](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/SHA256SUMS.txt)核对。未能核实时告知用户并暂停。
+   - 版本为 2.0.1，仓库为 `dongmingzh/surgical-studio`。
+   - [Surgical-Studio-Mac.dmg](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg)
+   - SHA-256 为 `11d626edf7e5f986acedf4113d6c0762f0d4eb591400cc4080a2f247d97c4c8d`
+   - 在 Mac 对实际下载文件运行 `shasum -a 256 "$HOME/Downloads/Surgical-Studio-Mac.dmg"`（路径按实际位置调整），并与上述值及[发布校验清单](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/SHA256SUMS.txt)核对。未能核实时告知用户并暂停。
 4. 双击 DMG，将应用复制到「应用程序」。已有版本时先让用户保存项目、退出并决定是否替换。遇到密码、授权或安全提示交给用户。不要索取密码、移除隔离属性、改签名或更改安全策略。
 5. 复制完成后从「应用程序」启动，确认出现欢迎界面即可。不要打开最近项目或导入任何病例。完成后告诉用户安装位置、已验证的项目及仍需本人处理的提示。

@@ -92,8 +92,8 @@ input{font-size:19px;display:block;line-height:1.6;padding:7px 12px;margin-top:5
 .figure img{aspect-ratio:16/9;border-radius:12px;object-fit:contain;background:#151519}
 #how{min-height:3.6em;margin-bottom:0}
 .pair{align-items:start;margin-top:40px;grid-template-columns:1fr 1fr}
-.deck img{border-radius:9px;width:83%}
-.deck a+a img{margin:-6% 0 0 auto;border:1px solid #605e5e}
+.deck img{border:1px solid var(--line);border-radius:7px;width:100%}
+.deck a+a img{margin:12px 0 0 auto;border:1px solid var(--line)}
 #install{background:#f0efe9;margin-top:88px;padding:76px 0}
 .reading{width:min(88%,720px);margin:auto}
 .reading ol{padding-left:24px;margin:36px 0}
@@ -113,8 +113,6 @@ footer span{margin-right:auto}
   .practice,#calc{padding:26px}
   .tools{gap:4%}
   #toolList button{padding:11px}
-  .deck img{width:74%}
-  .deck a+a img{margin-top:-15%}
   .lead{font-size:17px}
 }
 @media(max-width:720px){

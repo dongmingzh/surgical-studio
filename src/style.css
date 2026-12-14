@@ -327,6 +327,14 @@ input[type=range]:focus-visible{outline:1px solid var(--blue);outline-offset:2px
 .share-grid input[type=checkbox]:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .share-sheet .share-summary{padding-block:15px}
 .share-sheet h2{font-weight:550}
+.share-sheet .share-intro{font-size:13px;margin:-12px 0 20px;max-width:38em}
+.share-fields-title{margin:0 0 2px;font-size:13px;font-weight:650}
+@media(max-width:650px){
+  .share-sheet{padding-inline:20px}
+  .share-grid{grid-template-columns:1fr;gap:18px}
+  .share-grid>div+div{border-top:1px solid var(--line);padding-top:15px}
+  .share-grid input:not([type=checkbox]),.share-grid select{min-width:0}
+}
 .share-grid label{color:#d3d3d9}
 .share-grid label input,.share-grid label select{color:var(--text)}
 .share-grid input:not([type=checkbox]),.share-grid select{background:#ffffff0c;border-radius:8px}

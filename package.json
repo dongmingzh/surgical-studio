@@ -1,6 +1,6 @@
 {
   "name": "surgical-studio",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Offline surgical video presentation workbench",
   "private": true,
   "main": "electron/main.cjs",
@@ -46,10 +46,24 @@
   "build": {
     "appId": "studio.surgical.app",
     "productName": "Surgical Studio",
-    "directories": { "output": "release/v2" },
-    "files": [ "dist/**/*", "electron/**/*", "package.json" ],
+    "directories": {
+      "output": "release/v2"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
     "asar": true,
-    "asarUnpack": [ "node_modules/sharp/**/*", "node_modules/@img/**/*" ],
-    "mac": { "target": "dir", "icon": "assets/icon.icns", "category": "public.app-category.medical", "identity": null }
+    "asarUnpack": [
+      "node_modules/sharp/**/*",
+      "node_modules/@img/**/*"
+    ],
+    "mac": {
+      "target": "dir",
+      "icon": "assets/icon.icns",
+      "category": "public.app-category.medical",
+      "identity": null
+    }
   }
 }
