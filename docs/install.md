@@ -4,7 +4,7 @@
 
 ## 我自己安装
 
-1. 点屏幕左上角的苹果菜单  → **关于本机**。芯片一栏是 Apple M 系列、系统是 macOS 13 或更高版本就可以用。暂不支持 Intel Mac、iPhone、iPad 和 Windows。
+1. 点屏幕左上角的苹果菜单  → **关于本机**。安装包适用于搭载 Apple 芯片、运行 macOS 13 或更高版本的 Mac。M 系列及 MacBook Neo 的 A18 Pro 均符合安装条件。暂不支持 Intel Mac、iPhone、iPad 和 Windows。
 2. 点击上方下载链接。只需要 **Surgical-Studio-Mac.dmg**。如果浏览器问保存到哪里，选「下载」。
 3. 在访达的「下载」中双击这个文件。把左边的 Surgical Studio 图标拖到右边的「应用程序」文件夹（Applications）。如果已有旧版，请先保存项目、退出旧版，并确认是否要替换。
 4. 等复制结束，从访达的「应用程序」打开 Surgical Studio。可以推出访达侧栏里的同名磁盘。点「第一次使用？用样片练习剪辑」，跟着提示试剪一段。

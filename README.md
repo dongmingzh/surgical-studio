@@ -19,7 +19,7 @@
 <p align="center">
   <br clear="right">
   <a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg"><img src="docs/images/download.png" width="190" alt="下载 Surgical Studio 2.0 Mac 版"></a><br>
-  Apple M 系列 · macOS 13+<br>
+  Apple 芯片 · macOS 13+<br>
   未经 Apple 公证，请先看<a href="docs/install.md">安装说明</a>
 </p>
 
@@ -27,7 +27,7 @@
 <details>
 <summary><strong>安装与入门 · 先用样片练习</strong></summary>
 
-1. 打开苹果菜单 →「关于本机」，确认是 Apple M 系列芯片，系统为 macOS 13 或以上。暂不提供 Intel Mac、Windows 或手机版安装包。
+1. 打开苹果菜单 →「关于本机」，确认搭载 Apple 芯片且系统为 macOS 13 或以上。MacBook Neo 的 A18 Pro 符合安装条件。暂不提供 Intel Mac、Windows 或手机版安装包。
 2. [下载 Mac 版](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg)，只需约 137 MB 的 `Surgical-Studio-Mac.dmg`。双击打开，把左边的应用拖到右边的「应用程序」。复制完成后，从「应用程序」打开。遇到安全提示，请先看[安装与校验说明](docs/install.md)。
 3. 点「第一次使用？用样片练习剪辑」。点「开始保留」，等几秒，点「结束保留」，再点「预览这 1 段」。练习不会改动你的项目。
 
