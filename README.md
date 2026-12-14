@@ -1,13 +1,13 @@
 <p align="center"><img src="docs/images/icon.svg" width="64" alt=""></p>
 <h1 align="center">Surgical Studio</h1>
-<p align="center"><strong>在 Mac 上整理手术录像，剪出会议短片，给关键画面加讲解。</strong></p>
-<p align="center">两小时的手术，台上只讲十分钟。<br>现场讲解时，点步骤名就能跳到那一幕。<br>需要交片时，选出要放的几段，就能连成一个 MP4。</p>
+<p align="center"><strong>给外科医生的 Mac 手术视频工作台</strong></p>
+<p align="center">两小时的录像，台上只讲十分钟。<br>点步骤名跳到关键画面，给操作加上讲解。<br>选好要放的几段，导出 MP4 或演示包。</p>
 <p align="center"><a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.0/Surgical-Studio-Mac.dmg"><img src="docs/images/download.png" width="204" alt="下载 Mac 版 DMG"></a></p>
-<p align="center">Apple M 系列芯片 · macOS 13 及以上 · 中文界面 · 约 137 MB<br>未经 Apple 公证，请先看<a href="docs/install.md">安装说明</a>　|　<a href="https://dongmingzh.github.io/surgical-studio/#keep">在线练习</a>　|　<a href="https://dongmingzh.github.io/surgical-studio/#assistant">请 AI 帮我安装</a></p>
+<p align="center">Apple M 系列 · macOS 13+ · 约 137 MB<br>未经 Apple 公证，请先看<a href="docs/install.md">安装说明</a><br><a href="https://dongmingzh.github.io/surgical-studio/#keep">在线练习</a>　·　<a href="https://dongmingzh.github.io/surgical-studio/#assistant">请 AI 帮我安装</a></p>
 
 ![Surgical Studio 实机截图。腹腔镜模拟训练示例，左侧打勾的三段将进入短片。](docs/images/studio.jpg)
 
-*截图使用 AI 合成的训练器场景，演示软件操作，不含真实病例。软件在本机处理录像，无需注册或调用 AI。*
+中文界面，无需注册，视频在本机处理。截图中的训练模型由 AI 合成，仅演示操作，不含真实病例。应用本身无需 AI。
 
 [第一次打开](#start)　·　[怎么留片段](#keep)　·　[怎么缩到 10 分钟](#time)　·　[怎么做标注](#teach)　·　[交片与演示](#deliver)
 
