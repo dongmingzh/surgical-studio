@@ -15,7 +15,7 @@ function gallery(selector, image, describe) {
 }
 
 const tips = {
-  studio: '点「记位置」或按 N，给步骤起名。演示时点名字，马上回到这一幕。',
+  studio: '点「记位置」或按 N 加书签，点铅笔改名。演示时，点目录里的名字就能跳回来。',
   cuts: '5 分钟里有 2 分钟保持原速，其余 3 分钟用 1.5×，预计成片 4 分钟。',
   labels: '按 R 沿边缘点出一个范围，点「完成绘制」，再调颜色和浓度。',
   present: '点「演示」后，点击左侧步骤名。暂停时跳转，画面也会保持暂停。'
@@ -79,15 +79,15 @@ function calculate() {
   if (available <= 0) return result('原速和定格已占满时间', '缩短原速片段或减少定格，给其他片段留出时间。')
   const rate = flexible / available
   if (rate > 2) return result('最快也要 ' + clock(Math.ceil(flexible / 2) + fixed + hold),
-    '保持当前原速段和定格，需从跟随片段再剪掉至少 ' + clock(flexible - available * 2) + '，才能在 2× 以内放完。')
+    '保持当前原速段和定格，需从可调速的部分再剪掉至少 ' + clock(flexible - available * 2) + '，才能在 2× 以内放完。')
   if (rate < .5) return result('最慢 0.5×，预计 ' + clock(flexible * 2 + fixed + hold),
     '时间足够。若无需刚好用满，可以保留自然节奏。')
   const speed = Number((Math.round(rate * 1e5) / 1e5).toFixed(3))
   const parts = []
   if (fixed) parts.push('原速 ' + clock(fixed))
-  parts.push((rate > 1 ? '加速后 ' : rate < 1 ? '减速后 ' : '跟随段 ') + clock(available))
+  parts.push((rate > 1 ? '加速后 ' : rate < 1 ? '减速后 ' : '其他片段 ') + clock(available))
   if (hold) parts.push('定格 ' + clock(hold))
-  result('跟随片段用 ' + speed + '×', parts.join(' ＋ ') + ' ＝ ' + clock(target))
+  result((fixed ? '其他片段用 ' : '全部片段用 ') + speed + '×', parts.join(' ＋ ') + ' ＝ ' + clock(target))
 }
 calc.addEventListener('input', calculate)
 calc.onsubmit = event => { event.preventDefault(); calculate() }
@@ -113,4 +113,27 @@ copy.onclick = async () => {
     field.select()
     msg.textContent = '已选中，请手动复制。'
   }
+}
+
+const tutorial = find('#lesson-video')
+const chapters = [...document.querySelectorAll('[data-seek]')]
+function highlightChapter() {
+  const current = chapters.findLast(button => tutorial.currentTime >= Number(button.dataset.seek))
+  for (const button of chapters) {
+    if (button === current) button.setAttribute('aria-current', 'step')
+    else button.removeAttribute('aria-current')
+  }
+}
+for (const button of chapters) {
+  button.onclick = () => {
+    tutorial.currentTime = Number(button.dataset.seek)
+    tutorial.play().catch(() => tutorial.focus())
+  }
+}
+tutorial.addEventListener('timeupdate', highlightChapter)
+highlightChapter()
+for (const video of document.querySelectorAll('video')) {
+  video.addEventListener('play', () => {
+    for (const other of document.querySelectorAll('video')) if (video !== other) other.pause()
+  })
 }

@@ -16,3 +16,7 @@ test-artifacts/
 *.pptx
 *.zip
 recovery.json
+# Only the published walkthrough and its synthetic examples belong in Pages.
+!docs/media/first-cut.mp4
+!docs/media/freeze.mp4
+!docs/example/video.mp4

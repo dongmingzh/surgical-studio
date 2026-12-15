@@ -2,12 +2,18 @@
 
 [**下载 Mac 安装包（约 137 MB）**](https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg)　·　[图文使用说明](https://github.com/dongmingzh/surgical-studio#readme)
 
-## 我自己安装
+## 只下载一个文件就够了
+
+请点上面的「下载 Mac 安装包」。如果已经打开 GitHub 的下载列表，只选 **Surgical-Studio-Mac.dmg**。源码、校验清单和 Media-Source 都不用安装。
 
 1. 点屏幕左上角的苹果菜单  → **关于本机**。安装包适用于搭载 Apple 芯片、运行 macOS 13 或更高版本的 Mac。M 系列及 MacBook Neo 的 A18 Pro 均符合安装条件。暂不支持 Intel Mac、iPhone、iPad 和 Windows。
 2. 点击上方下载链接。只需要 **Surgical-Studio-Mac.dmg**。如果浏览器问保存到哪里，选「下载」。
 3. 在访达的「下载」中双击这个文件。把左边的 Surgical Studio 图标拖到右边的「应用程序」文件夹（Applications）。如果已有旧版，请先保存项目、退出旧版，并确认是否要替换。
 4. 等复制结束，从访达的「应用程序」打开 Surgical Studio。可以推出访达侧栏里的同名磁盘。点「第一次使用？用样片练习剪辑」，跟着提示试剪一段。
+
+![安装示意图。将左边的软件拖进右边的应用程序文件夹。](images/install.png)
+
+[看一分钟操作演示](https://dongmingzh.github.io/surgical-studio/#watch) · [试着点视频目录](https://dongmingzh.github.io/surgical-studio/example/)
 
 剪辑和导出 MP4 所需的工具已内置。无需注册，也无需安装 Python。只有在会议电脑上需要从 PPT 联动播放网页时，才需另行准备 Python 3。
 

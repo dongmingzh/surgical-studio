@@ -4,12 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Surgical Studio · 给外科医生的 Mac 手术视频剪辑与演示工具</title>
-<meta name="description" content="两小时的手术录像，会上只讲五分钟。提前标出关键步骤，演示时点一下就能跳转。挑出几段、加上讲解，导出 MP4 或网页与 PPT。中文界面，本机处理。">
+<meta name="description" content="两小时的手术录像，会上只讲十分钟。提前做好视频目录，演示时点一下就能跳转。挑出几段、加上讲解，导出 MP4 或网页与 PPT。中文界面，本机处理。">
 <meta property="og:title" content="Surgical Studio · 讲到哪一步，就播哪一步">
 <meta property="og:description" content="在 Mac 上标出手术步骤，剪出会议短片，制作教学标注。">
-<meta property="og:image" content="https://dongmingzh.github.io/surgical-studio/images/studio.jpg?v=3">
+<meta property="og:image" content="https://dongmingzh.github.io/surgical-studio/images/social.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Surgical Studio 手术视频剪辑、标注与演示">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.svg">
-<link rel="stylesheet" href="site.css?v=4">
+<link rel="stylesheet" href="site.css?v=5">
 </head>
 <body>
 <header><nav class="wrap" aria-label="主导航">
@@ -19,25 +23,40 @@
 <main id="home">
 <section class="intro wrap">
 <h1>讲到哪一步，<wbr>就播哪一步。</h1>
-<p class="lead">给外科医生的 Mac 手术视频工具。<br>标好步骤，台上点一下就能跳到关键画面。<br class="phone">也能挑出几段，加上讲解，导出 MP4 或演示包。</p>
-<div class="actions"><a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg" class="cta"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Mac 版</a><a href="#assistant">请 AI 帮我安装</a></div>
-<p class="meta">2.0.1 · Apple 芯片 · macOS 13+ · 约 137 MB<br class="phone"><span class="separator">　</span>未经 Apple 公证，<a href="#install">首次打开说明</a></p>
+<p class="lead">给外科医生的 Mac 手术视频工具。<br>给录像做目录，上台点一下就能跳转。<br class="phone">剪片、标注，生成 MP4、网页和 PPT。</p>
+<div class="actions"><a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg" class="cta"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Mac 版</a><a href="#watch">看 1 分钟演示</a></div>
+<p class="meta">2.0.1 · Apple 芯片 · macOS 13+ · 约 137 MB<br class="phone"><span class="separator">　</span>未经 Apple 公证，<a href="#install">首次打开说明</a> · <a href="#assistant">请 AI 帮我安装</a></p>
 </section>
 <section class="wrap" id="tour" aria-label="实机操作图解">
 <div class="switcher" role="group" aria-label="选择要看的功能">
-<button aria-pressed="true" data-name="studio">记位置</button><button aria-pressed="false" data-name="cuts">剪短片</button><button aria-pressed="false" data-name="labels">加标注</button><button aria-pressed="false" data-name="present">上台讲</button></div>
+<button aria-pressed="true" data-name="studio">做目录</button><button aria-pressed="false" data-name="cuts">剪短片</button><button aria-pressed="false" data-name="labels">加标注</button><button aria-pressed="false" data-name="present">上台讲</button></div>
 <div class="screen"><a href="images/studio.jpg" target="_blank" rel="noopener" title="查看大图"><img width="1840" height="1150" src="images/studio.jpg?v=3" alt="模拟训练实机截图，目录中三个勾选片段共五分钟" fetchpriority="high" id="shot"></a></div>
-<p class="tip" aria-live="polite">点「记位置」或按 N，给步骤起名。演示时点名字，马上回到这一幕。</p>
-<p class="caption">点击可放大实机截图。图中为 AI 合成训练模型，<br class="phone">仅演示软件操作。视频在本机处理。</p>
-<div class="jump"><a href="#keep">练习保留片段</a><a href="#calc">计算会议倍速</a><a href="#teach">看标注效果</a><a href="#deliver">怎么交片</a></div>
+<p class="tip" aria-live="polite">点「记位置」或按 N 加书签，点铅笔改名。演示时，点目录里的名字就能跳回来。</p>
+<p class="caption">点击可放大实机截图。本站用合成训练画面和三维缝合垫演示，不含真实病例。</p>
+<div class="jump"><a href="#keep">练习剪一段</a><a href="#calc">计算会议倍速</a><a href="#teach">看标注效果</a><a href="#deliver">生成网页和 PPT</a></div>
+</section>
+<section class="chapter wrap walkthrough" id="watch">
+<h2>看一分钟，跟着剪两段</h2>
+<div class="movie-grid">
+<video id="lesson-video" controls playsinline preload="none" poster="images/tour.jpg" aria-label="一分钟实机操作演示，含中文字幕，无声"><source src="media/first-cut.mp4" type="video/mp4"></video>
+<div class="chapters"><p>点击下面任一步，从那里开始看。</p>
+<button type="button" data-seek="0"><span>00:00</span> 导入视频</button>
+<button type="button" data-seek="5"><span>00:05</span> 加书签，按目录播放</button>
+<button type="button" data-seek="20"><span>00:20</span> 选出两段，连起来看</button>
+<button type="button" data-seek="40"><span>00:40</span> 给画面添加字幕</button>
+<button type="button" data-seek="45"><span>00:45</span> 只加速第二段</button>
+<button type="button" data-seek="55"><span>00:55</span> 选导出范围和格式</button></div>
+</div>
+<p>第一段从第 6 秒到第 10 秒，原速播放。第二段从第 18 秒到第 26 秒，用 2 倍速。拼好后共 8 秒。</p>
+<a href="example/">打开这次剪出的网页，点第二段试试</a>　<a href="media/first-cut.mp4">单独打开视频</a>
 </section>
 <section id="keep" class="chapter wrap split">
 <div>
-<h2>两次 K 之间，<br>就是要留下的画面。</h2>
+<h2>想留下哪一段，<br>开头结尾各按一次 K。</h2>
 <p>把 MP4 或 MOV 拖进窗口。假设你只想留下 <b>01:10 到 02:10</b>，共一分钟。</p>
 <ol class="instructions"><li>到 <b>01:10</b>，点「开始保留」或按 K。</li><li>播放或拖到 <b>02:10</b>，点「结束保留」或再按 K。</li></ol>
 <p><strong>左侧会出现一段打勾的片段。</strong>点「预览这 1 段」确认。前后的画面没有加入这段短片，原片仍然完整。</p>
-<details><summary>如何只记位置？选错了怎么撤销？</summary><p>只想回到某一幕，按 N 就够了。已记过的位置可以补上结束时间，再勾选「保留此段」。</p><p>第二次按 K 前按 Esc 放弃本段，完成后按 ⌘ Z 撤销。想只保留目录名称，取消勾选「保留此段」。</p></details>
+<details><summary>只想加书签，或选错了想撤销？</summary><p>按一次 N 就能把这一幕加到目录。剪短片可以直接用 K，无需先按 N。已记过的位置可以补上结束时间，再勾选「保留此段」。</p><p>第二次按 K 前按 Esc 放弃本段，完成后按 ⌘ Z 撤销。想只保留目录名称，取消勾选「保留此段」。</p></details>
 </div>
 <div>
 <div class="practice" id="practice" data-state="0" role="group" aria-label="保留一分钟练习">
@@ -63,7 +82,7 @@
 <p>20 分钟原片，点「导出与分享」，选「完整视频」，把「导出倍速」设为 <b>2×</b>。不加定格，预计正好 10 分钟。播放器下方的倍速只影响看片。</p>
 <h3>重要动作要原速讲</h3>
 <p>假设保留了 14 分钟，其中 2 分钟需要原速。软件可以帮你算出其余片段的倍速。</p>
-<ol class="instructions"><li>在「成片」里，把这 2 分钟设为 <b>1×</b>。其余片段选「跟随」。</li>
+<ol class="instructions"><li>在「成片」里，把这 2 分钟设为 <b>1×</b>。其余片段选「跟随」，让它们一起用建议的速度。</li>
 <li>「会议目标时长」填 <b>10:00</b>。只填 10 会被当作 10 秒。</li>
 <li>点 <b>「跟随片段采用 1.5×」</b>才会生效。12 分钟变 8 分钟，加上原速 2 分钟，合计 10 分钟。</li>
 <li>预览后，导出选「仅保留的 … 段」，核对预计时长。</li></ol>
@@ -79,9 +98,9 @@
 <label>额外定格合计<input name="hold" value="00:00" maxlength="10" spellcheck="false"></label>
 </div>
 <div class="presets"><button type="button" data-times="20:00,10:00,00:00">整片 20 分钟</button><button type="button" data-times="14:00,10:00,02:00">14 分钟含原速段</button><button type="button" data-times="05:00,04:00,02:00">5 分钟剪到 4 分钟</button></div>
-<div class="result" role="status" aria-live="polite"><strong id="answer">跟随片段用 1.5×</strong><p id="equation">原速 02:00 ＋ 加速后 08:00 ＝ 10:00</p></div>
+<div class="result" role="status" aria-live="polite"><strong id="answer">其他片段用 1.5×</strong><p id="equation">原速 02:00 ＋ 加速后 08:00 ＝ 10:00</p></div>
 </form>
-<p class="caption"><a href="images/timing.png" target="_blank" rel="noopener">看软件中的填写位置 ↗</a>　这里按原速段和「跟随」段估算。应用也支持给各段单独设速。实际时长受帧率、编码和定格影响，交稿前留几秒余量。</p>
+<p class="caption"><a href="images/meeting.jpg" target="_blank" rel="noopener">看软件中的填写位置 ↗</a>　这里按原速播放的时间和需要调速的时间估算。应用也支持给各段单独设速。实际时长受帧率、编码和定格影响，交稿前留几秒余量。</p>
 </div></div>
 <details><summary>填完时间，为什么没有建议倍速？</summary><p>至少有一段需要选「跟随」。可调范围是 0.5–2×。20 分钟全选，最快也要 10 分钟。如果只给 8 分钟，先把片段合计剪到 16 分钟以内，再选 2×。有原速片段或定格时还需再留时间。软件不会自动删掉镜头。</p></details>
 <details><summary>能自动压到 500 MB 以内吗？</summary><p>目前可以按目标时长计算倍速，不能指定文件大小。时长减半不保证文件体积减半。如果会务组限制 MB，请核对导出的 MP4 大小。</p></details>
@@ -91,29 +110,33 @@
 <p>按空格暂停，打开「标注」。选一种工具，看看它能做什么。</p>
 <div class="tools"><div id="toolList">
 <button aria-pressed="false" data-name="title" data-how="在步骤详情中点「用步骤名称生成标题」，可补充副标题。也可按 T 输入文字，再选「步骤标题」。">步骤标题<kbd>步骤名</kbd></button>
-<button aria-pressed="false" data-name="lowerThird" data-how="按 T 输入一句话，回车确认。左栏选「字幕带」，可切换学术宋体和现代黑体。拖动换位置，双击改字。">字幕带<kbd>T</kbd></button>
+<button aria-pressed="false" data-name="pad-lowerThird" data-how="按 T 输入一句话，回车确认。左栏选「字幕带」，可切换学术宋体和现代黑体。拖动换位置，双击改字。">字幕带<kbd>T</kbd></button>
 <button aria-pressed="false" data-name="clean" data-how="按 T 输入简短名称，回车后选「纯文字」。拖到不遮挡动作的空白位置。下一条可点「在当前画面沿用此样式」。">纯文字<kbd>T</kbd></button>
-<button aria-pressed="false" data-name="anatomy" data-how="按 L，先点要指的位置，再输入名称。文字和引线末端可以分别拖动。">引线标签<kbd>L</kbd></button>
+<button aria-pressed="false" data-name="pad-anatomy" data-how="按 L，先点要指的位置，再输入名称。文字和引线末端可以分别拖动。">引线标签<kbd>L</kbd></button>
 <button aria-pressed="false" data-name="outline" data-how="按 B 沿轮廓依次点至少 3 个点，按回车完成。拖动节点调整边缘，双击线条补一个点。">虚线边界<kbd>B</kbd></button>
-<button aria-pressed="true" data-name="region" data-how="按 R 沿区域外围点至少 3 个点，点「完成绘制」。选择颜色，拖动「区域颜色浓度」调深浅。按住 H 对照原画面。">区域着色<kbd>R</kbd></button>
+<button aria-pressed="true" data-name="pad-region" data-how="按 R 沿区域外围点至少 3 个点，点「完成绘制」。选择颜色，拖动「区域颜色浓度」调深浅。按住 H 对照原画面。">区域着色<kbd>R</kbd></button>
 </div>
-<div class="figure"><a id="full" href="images/region.jpg" target="_blank" rel="noopener"><img id="preview" width="1220" height="686" src="images/region.jpg" loading="lazy" alt="圆环所在的范围覆盖了半透明青绿色"></a>
+<div class="figure"><a id="full" href="images/pad-region.jpg" target="_blank" rel="noopener"><img id="preview" width="1220" height="686" src="images/pad-region.jpg" loading="lazy" alt="缝合垫中间的一针覆盖了半透明青绿色"></a>
 <p id="how" aria-live="polite">按 R 沿区域外围点至少 3 个点，点「完成绘制」。选择颜色，拖动「区域颜色浓度」调深浅。按住 H 对照原画面。</p></div></div>
 <div class="pair"><div><h3>让标注显示 3 秒</h3><p>在左栏选持续时间，或设定出现和消失时间。画面照常向前播放。标注位置固定，镜头移动时请检查指向。</p></div>
 <div><h3>让画面定格 3 秒</h3><p>选「定格讲解」3 秒。成片在标注出现时额外停留 3 秒，期间静音。预览成片查看效果，导出时打开「画面标注」。</p></div></div>
+<div id="freeze" class="split">
+<video controls playsinline preload="none" poster="images/pad-anatomy.jpg" aria-label="8 秒定格效果演示，无声"><source src="media/freeze.mp4" type="video/mp4"></video>
+<div><h3>看一次实际定格效果</h3><p>5 秒的镜头加上 3 秒定格，共 8 秒。播放到第 2 秒时，画面停住，引线指向线结。第 5 秒后，镜头继续移动。</p></div>
+</div>
 </section>
 <section class="chapter wrap split" id="deliver">
 <div><h2>会上怎么放，<br>会后怎么发？</h2>
-<p><b>用自己的 Mac 讲。</b>按 N 记位置，点铅笔改名。点「演示」后按名称跳转，暂停时跳转仍会暂停。无需导出。</p>
+<p><b>用自己的 Mac 讲。</b>按 N 加书签，点铅笔改名。点「演示」后按名称跳转，暂停时跳转仍会暂停。无需导出。</p>
 <p><b>交给会务组。</b>在「导出与分享」选「仅保留的 3 段」和 MP4，确认标注和时长，点「确认生成」。选「完整视频」会包含没勾选的画面。</p>
 <p><b>要在 PPT 里点步骤。</b>选「演示包」，把整个文件夹带到会场。会议电脑需有 Python 3，先运行包内启动器，再点幻灯片上的步骤。请提前试播，另备 MP4。</p>
-<a href="https://github.com/dongmingzh/surgical-studio#readme">看完整图文教程 ↗</a></div>
+<a href="example/">打开带目录的演示网页</a>　<a href="https://github.com/dongmingzh/surgical-studio#deliver">演示包使用说明</a></div>
 <div class="deck"><a href="images/cover.jpg" target="_blank" rel="noopener"><img src="images/cover.jpg?v=4" loading="lazy" alt="腹腔镜模拟训练 PPT 封面"></a><a href="images/steps.jpg" target="_blank" rel="noopener"><img src="images/steps.jpg?v=4" loading="lazy" alt="成片步骤目录，起点是零分、一分和三分"></a><p class="caption">生成的 PPT 可编辑。三段原速拼接后，目录自动改用成片时间。</p></div>
 </section>
 <section id="install"><div class="reading">
 <p class="eyebrow">开始使用 · Surgical Studio 2.0.1</p><h2>从下载到剪出第一段</h2>
 <ol><li><b>确认你的 Mac 可以用</b><p>点苹果菜单 → 关于本机。芯片为 Apple 芯片（包括 MacBook Neo 的 A18 Pro），系统为 macOS 13 或更高。暂不支持 Intel Mac、Windows 和手机。</p></li>
-<li><b><a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg">下载 Mac 安装包 ↓</a></b><p>双击下载的 Surgical-Studio-Mac.dmg，把左边的应用拖进右边的「应用程序」。等复制结束，从「应用程序」里打开。无需注册，剪辑和导出 MP4 所需的工具已内置。</p></li>
+<li><b><a href="https://github.com/dongmingzh/surgical-studio/releases/download/v2.0.1/Surgical-Studio-Mac.dmg">下载 Mac 安装包 ↓</a></b><p>双击下载的 Surgical-Studio-Mac.dmg，把左边的应用拖进右边的「应用程序」。等复制结束，从「应用程序」里打开。无需注册，剪辑和导出 MP4 所需的工具已内置。</p><img src="images/install.png" loading="lazy" alt="示意图，拖到应用程序后，从访达打开"></li>
 <li><b>用样片练习一次</b><p>在首页点「第一次使用？用样片练习剪辑」，跟着提示点「开始保留」「结束保留」「预览这 1 段」。练习不会改动你的项目。</p></li></ol>
 <details><summary>Mac 提示无法验证开发者，怎么办？</summary><p>此版本仅在本地签名，未经 Apple 公证。请先核对来源和<a href="https://github.com/dongmingzh/surgical-studio/blob/main/docs/install.md">文件校验值</a>，再阅读 <a href="https://support.apple.com/zh-cn/102445">Apple 安全说明</a>。确认来源可信、文件未被篡改且单位允许后，可在「系统设置 → 隐私与安全性」中自行决定是否仍要打开。提示文件损坏或恶意软件时请停止安装。</p></details>
 <details><summary>视频会上传吗？下次还能接着剪吗？</summary><p>视频只在本机处理。按 ⌘ S 保存，保留原片，下次点「打开项目」选 JSON。软件不会自动脱敏，请仅使用已获授权的素材，分享前检查画面、声音、封面与署名。不要把病例或项目文件发给 AI 或上传 GitHub。</p></details>
@@ -123,6 +146,6 @@ https://raw.githubusercontent.com/dongmingzh/surgical-studio/main/docs/install.m
 <button class="mini" id="copy" hidden>复制给 AI</button> <span role="status" id="status"></span></div>
 </div></section></main>
 <footer class="wrap"><b>Surgical Studio</b><span>张洞铭 · Dongming Zhang</span><a href="https://github.com/dongmingzh/surgical-studio#readme">GitHub ↗</a><a href="https://github.com/dongmingzh/surgical-studio/issues">反馈问题</a></footer>
-<script src="guide.js?v=3"></script>
+<script src="guide.js?v=5"></script>
 </body>
 </html>
